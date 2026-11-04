@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+work/
+outputs/
+*.mp4
+*.mkv
+*.wav
+*.mp3
+*.log
+.env
