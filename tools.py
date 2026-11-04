@@ -2,11 +2,14 @@
 import argparse
 import json
 import subprocess
+import sys
 from pathlib import Path
 import imageio_ffmpeg
 from PIL import Image, ImageDraw
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
 def run(args):
     subprocess.run([FFMPEG, '-hide_banner', '-loglevel', 'error', '-y', *args], check=True)
@@ -28,13 +31,13 @@ def sheets(source, output, duration, step):
         canvas.save(output / f'sheet_{page//24:02}.jpg', quality=90)
         print(f'sheet {page//24} done', flush=True)
 
-def transcribe(source, output, model):
+def transcribe(source, output, model, device='cpu'):
     from faster_whisper import WhisperModel
     output.mkdir(parents=True, exist_ok=True)
     wav = output / 'audio.wav'
     if not wav.exists():
         run(['-i', str(source), '-vn', '-ac', '1', '-ar', '16000', str(wav)])
-    engine = WhisperModel(model, device='cpu', compute_type='int8', cpu_threads=8)
+    engine = WhisperModel(model, device=device, compute_type='int8_float16' if device == 'cuda' else 'int8', cpu_threads=8)
     segments, info = engine.transcribe(str(wav), language='zh', vad_filter=True, beam_size=3)
     result = []
     with (output / 'transcript.txt').open('w', encoding='utf-8') as f:
@@ -55,8 +58,9 @@ if __name__ == '__main__':
     p.add_argument('--duration', type=float, default=6930.37)
     p.add_argument('--step', type=int, default=90)
     p.add_argument('--model', default='small')
+    p.add_argument('--device', choices=['cpu', 'cuda'], default='cpu')
     a = p.parse_args()
     if a.action == 'sheets':
         sheets(a.source, a.output, a.duration, a.step)
     else:
-        transcribe(a.source, a.output, a.model)
+        transcribe(a.source, a.output, a.model, a.device)
