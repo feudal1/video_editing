@@ -1,0 +1,50 @@
+{
+  "title": "AI 陪玩 · GTA5 港口踩点",
+  "intro_title": "AI 有肉体陪玩",
+  "intro_sub": "GTA5 剧情模式 · 港口踩点  |  11月10日",
+  "frame": "scale",
+  "source": "C:\\Users\\Administrator\\Videos\\2026-11-10 19-52-30.mp4",
+  "source_duration": 2361.43,
+  "output": "E:\\video\\edits\\2026-11-10-ai-companion\\2026-11-10-port-scout.mp4",
+  "segments": [
+    {
+      "start": 9.0,
+      "end": 58.0,
+      "chapter": "摸进码头"
+    },
+    {
+      "start": 610.0,
+      "end": 666.0,
+      "chapter": "码头搬运工"
+    },
+    {
+      "start": 1116.0,
+      "end": 1157.0,
+      "chapter": "混上吊机"
+    },
+    {
+      "start": 1585.0,
+      "end": 1633.0,
+      "chapter": "拍完照闪人"
+    },
+    {
+      "start": 1989.0,
+      "end": 2033.0,
+      "chapter": "回程定计"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Videos\\2026-11-10 20-36-09.mp4",
+      "source_duration": 1517.97,
+      "start": 321.0,
+      "end": 357.0,
+      "chapter": "作战会议"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Videos\\2026-11-10 20-36-09.mp4",
+      "source_duration": 1517.97,
+      "start": 442.0,
+      "end": 476.0,
+      "chapter": "给老麦打电话"
+    }
+  ]
+}
