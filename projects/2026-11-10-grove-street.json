@@ -1,0 +1,46 @@
+{
+  "title": "AI 陪玩 · GTA5 大闹洛圣都",
+  "intro_title": "AI 有肉体陪玩",
+  "intro_sub": "GTA5 剧情模式 · 格罗夫街到瑜伽垫  |  11月10日",
+  "frame": "scale",
+  "source": "C:\\Users\\Administrator\\Videos\\2026-11-10 21-21-13.mp4",
+  "source_duration": 5658.23,
+  "output": "E:\\video\\edits\\2026-11-10-second\\2026-11-10-grove-street.mp4",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 35.0,
+      "chapter": "AI 跟班骑摩托"
+    },
+    {
+      "start": 2160.0,
+      "end": 2210.0,
+      "chapter": "和 Lamar 斗嘴"
+    },
+    {
+      "start": 2313.0,
+      "end": 2343.0,
+      "chapter": "武装国度"
+    },
+    {
+      "start": 3690.0,
+      "end": 3745.0,
+      "chapter": "格罗夫街突围"
+    },
+    {
+      "start": 3940.0,
+      "end": 3995.0,
+      "chapter": "摩托艇逃命"
+    },
+    {
+      "start": 5070.0,
+      "end": 5120.0,
+      "chapter": "瑜伽课"
+    },
+    {
+      "start": 5393.0,
+      "end": 5433.0,
+      "chapter": "吉米的网友"
+    }
+  ]
+}
